@@ -27,7 +27,7 @@
 The following corresponds roughly with Pet3r's MetaGame entry classes ... I assume that between Level 0 and 1 there will be various quests (debug, new UI, some cryptoAPI integration) that gets rewarded with SEEDS and progressively rank up. I suggest 1/3rd learning, 1/3 quests, and 1/3 peer assessment (pledge your seeds for others to assess skills against themselves). The latter I'm still contemplating how ... 
 
 <table>
-<tr><th>Appearance</td><th>Role</td><th>Tag</td><th>Base</td><th>Core</td>th>Peer Assess</td></tr>
+<tr><th>Appearance</td><th>Role</td><th>Tag</td><th>Base</td><th>Core</th>th>Peer Assess</td></tr>
 <tr><td>
 <img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/white-mage.png"></img>
 <img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/white-mage+female.png"></img>
