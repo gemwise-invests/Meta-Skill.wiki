@@ -1,4 +1,4 @@
-# European Tolkienscape
+# Non-European Tolkienscape
 
 ## Cross-overs
 The graphics are lifted from a turn-based game but as the MetaCartel is global, need to support universe where the story telling is different. Some thoughts:
@@ -28,8 +28,7 @@ Problem is genders not easily distinguished visually.
 <tr><td></td><td></td><td>
 <img src="https://github.com/knyghtmare/War_of_Legends/blob/master/images/units/minotaurs/shaman.png"></img></td><td>
 <img src="https://github.com/knyghtmare/War_of_Legends/blob/master/images/units/gnolls/gnoll.png"></img></td><td>
-<img src="https://github.com/knyghtmare/War_of_Legends/blob/master/images/units/minotaurs/gore.png"></img></td><td>
-</td></tr>
+<img src="https://github.com/knyghtmare/War_of_Legends/blob/master/images/units/minotaurs/gore.png"></img></td></tr>
 <tr><td></td><td></td><td>
 <img src="https://github.com/wesnoth/wesnoth/blob/master/data/core/images/units/saurians/soothsayer/soothsayer.png"></img></td><td></td><td>
 <img src="https://github.com/wesnoth/wesnoth/blob/master/data/core/images/units/saurians/skirmisher/skirmisher.png"></img>
@@ -38,6 +37,12 @@ Problem is genders not easily distinguished visually.
 <img src="https://github.com/wesnoth/wesnoth/blob/master/data/core/images/units/dunefolk/burner/burner.png"></img>
 <img src="https://github.com/wesnoth/wesnoth/blob/master/data/core/images/units/dunefolk/burner/burner+female.png"></img></td><td></td><td>
 <img src="https://github.com/wesnoth/wesnoth/blob/master/data/core/images/units/dunefolk/soldier/soldier.png"></img></td></tr>
+<tr><td></td><td></td><td>
+<img src="https://github.com/knyghtmare/The_Legend_Begins/blob/master/images/units/demons/shapeshifter.png">
+<img src="https://github.com/knyghtmare/The_Legend_Begins/blob/master/images/units/demons/shapeshifter+female.png"></td><td>
+<img src="https://github.com/knyghtmare/The_Legend_Begins/blob/master/images/units/demons/regular.png">
+<img src="https://github.com/knyghtmare/The_Legend_Begins/blob/master/images/units/demons/regular+female.png">
+</td></tr>
 <tr><td>Avatar</td><td></td><td>
 <img src="https://github.com/wesnoth/wesnoth/blob/master/data/core/images/units/elves-wood/shaman.png">
 </td><td>
@@ -74,6 +79,9 @@ Problem is genders not easily distinguished visually.
 <tr><td></td><td></td><td></td><td>
 <img src="https://github.com/knyghtmare/War_of_Legends/blob/master/images/units/human-legion/archer.png"></img></td><td>
 <img src="https://github.com/knyghtmare/War_of_Legends/blob/master/images/units/human-legion/soldier.png"></img></td></tr>
+<tr><td></td><td></td><td></td><td>
+<img src="https://github.com/knyghtmare/The_Legend_Begins/blob/master/images/units/humans-northern/archer.png"></img></td><td>
+<img src="https://github.com/knyghtmare/The_Legend_Begins/blob/master/images/units/humans-northern/fighter.png"></img></td></tr>
 <tr><td></td><td></td><td></td><td>
 <img src="https://github.com/wesnoth/wesnoth/blob/master/data/core/images/units/orcs/archer.png"></img></td><td>
 <img src="https://github.com/wesnoth/wesnoth/blob/master/data/core/images/units/orcs/grunt.png"></img>
