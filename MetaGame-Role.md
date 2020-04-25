@@ -7,19 +7,19 @@
 <tr><td>
 <img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/child.png"></img>
 <img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/child+female.png"></img>
-<td>Drop-in guest</td><td>Huh? What' this?</td><td>Sheeple</td><td>Newbie</td><td>Prosumer</td></tr>
+<td>Drop-in guest</td><td>Huh? What's this?</td><td>Sheeple</td><td>Newbie</td><td>Prosumer</td></tr>
 <tr><td>
 <img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/mage.png"></img>
 <img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/mage+female.png"></img>
-<td>Developer (any)</td><td>Can code, I'm sold</td><td></td><td></td><td></td></tr>
+<td>Developer (any)</td><td>Can code, I'm sold</td><td>MetaGamer</td><td></td><td></td></tr>
 <tr><td>
 <img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/hunter.png"></img>
 <img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/hunter+female.png"></img>
-<td>Designer (any)</td><td>I hustle, I bustle</td><td></td><td></td><td></td></tr>
+<td>Designer (any)</td><td>I hustle, I bustle</td><td></td>Advocate<td></td><td></td></tr>
 <tr><td>
 <img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/thief.png"></img>
 <img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/thief+female.png"></img>
-<td>Delivery (system)</td><td>Have laptop, will travel</td><td></td><td></td><td></td></tr>
+<td>Delivery (system)</td><td>Have laptop, will travel</td><td>DAOops (DA oops!?)</td><td></td><td></td></tr>
 </table>
 
 ## Level 1 Know-HOW Competency
@@ -27,7 +27,7 @@
 The following corresponds roughly with Pet3r's MetaGame entry classes ... I assume that between Level 0 and 1 there will be various quests (debug, new UI, some cryptoAPI integration) that gets rewarded with SEEDS and progressively rank up. I suggest 1/3rd learning, 1/3 quests, and 1/3 peer assessment (pledge your seeds for others to assess skills against themselves). The latter I'm still contemplating how ... 
 
 <table>
-<tr><th>Appearance</td><th>Role</td><th>Tag</td><th>Base</td><th>Core</th>th>Peer Assess</td></tr>
+<tr><th>Appearance</td><th>Role</td><th>Tag</td><th>Base</td><th>Core</th><th>Peer Assess</th></tr>
 <tr><td>
 <img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/white-mage.png"></img>
 <img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/white-mage+female.png"></img>
