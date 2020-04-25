@@ -72,5 +72,14 @@ The following corresponds roughly with Pet3r's MetaGame entry classes ... I assu
 
 ## Level 2+ Know-WHAT mastery
 
-Diversification of roles per specific skill tree ... level 3 is personal icon, allowing scope for visiting experts.
+Diversification of roles per specific skill tree ... level 3 is mastery icon,
+
+## Reserved for Future Expansion
+
+The character graphics mainly draw from European Tolkien noosphere but plan for:
+* Drakes, Minotaur + Saurian - cross-over from 玄幻 (speculative fantasy);
+* Merfolk - cross-over from Oceanic mythos;
+* Elves - reserved for LatAm & avatar forestry;
+* calvery - intended for visiting experts;
+* Dunefolk + dwarves - Baahubali style epics
 
