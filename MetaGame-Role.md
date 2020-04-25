@@ -11,15 +11,15 @@
 <tr><td>
 <img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/mage.png"></img>
 <img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/mage+female.png"></img>
-<td>Developer (any)</td><td>Can code, I'm sold</td><td>MetaGamer</td><td></td><td></td></tr>
+<td>Developer (any)</td><td>Can code, I'm sold</td><td>MetaGamer</td><td>Squad member</td><td>Interspace Traveller</td></tr>
 <tr><td>
 <img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/hunter.png"></img>
 <img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/hunter+female.png"></img>
-<td>Designer (any)</td><td>I hustle, I bustle</td><td></td>Advocate<td></td><td></td></tr>
+<td>Designer (any)</td><td>I hustle, I bustle</td><td>Advocate</td><td>Promotor</td><td>Maven</td></tr>
 <tr><td>
 <img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/thief.png"></img>
 <img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/thief+female.png"></img>
-<td>Delivery (system)</td><td>Have laptop, will travel</td><td>DAOops (DA oops!?)</td><td></td><td></td></tr>
+<td>Delivery (system)</td><td>Have laptop, will travel</td><td>Early adopter</td><td>Contributor</td><td>DAOops (DA oops!?)</td></tr>
 </table>
 
 ## Level 1 Know-HOW Competency
