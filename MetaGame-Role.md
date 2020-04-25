@@ -2,6 +2,8 @@
 
 ## Level 0 (guest + onboarding)
 
+There needs to be a question on gender (male/female/random) to enable the right graphicset to be selected.
+
 <table>
 <tr><th>Appearance</td><th>Role</td><th>Tag</th><th>Base</td><th>Core</td><th>Peer Assess</td></tr>
 <tr><td>
@@ -24,7 +26,7 @@
 
 ## Level 1 Know-HOW Competency
 
-The following corresponds roughly with Pet3r's MetaGame entry classes ... I assume that between Level 0 and 1 there will be various quests (debug, new UI, some cryptoAPI integration) that gets rewarded with SEEDS and progressively rank up. I suggest 1/3rd learning, 1/3 quests, and 1/3 peer assessment (pledge your seeds for others to assess skills against themselves). The latter I'm still contemplating how ... 
+The following corresponds roughly with Pet3r's MetaGame entry classes ... I assume that between Level 0 and 1 there will be various quests (debug, new UI, some cryptoAPI integration) that gets rewarded with SEEDS and progressively rank up. I suggest 1/3rd learning, 1/3 quests, and 1/3 peer assessment (pledge your seeds for others to assess skills against themselves). The latter I'm still contemplating how ... perhaps [dekanbro's](https://discordapp.com/channels/684227450204323876/685917768905654288/700012960516669631) suggestion.
 
 <table>
 <tr><th>Appearance</td><th>Role</td><th>Tag</td><th>Base</td><th>Core</th><th>Peer Assess</th></tr>
@@ -39,7 +41,7 @@ The following corresponds roughly with Pet3r's MetaGame entry classes ... I assu
 <tr><td>
 <img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/red-mage.png"></img>
 <img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/red-mage+female.png"></img>
-<td>(fullstack) Mage</td><td>Front/Backend</td><td>IDE</td><td>Software Engineering</td><td></td></tr>
+<td>(fullstack) Mage</td><td>Front/Backend</td><td>IDE</td><td>Software Engineering</td><td>Agile Sprints</td></tr>
 <tr><td>
 <img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/bowman.png"></img>
 <img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/bowman+female.png"></img>
@@ -74,7 +76,7 @@ The following corresponds roughly with Pet3r's MetaGame entry classes ... I assu
 
 Diversification of roles per specific skill tree ... level 3 is mastery icon,
 
-## Reserved for Future Expansion
+# Reserved for Future Expansion
 
 The character graphics mainly draw from European Tolkien noosphere but plan for:
 * Drakes, Minotaur + Saurian - cross-over from 玄幻 (speculative fantasy);
@@ -83,3 +85,11 @@ The character graphics mainly draw from European Tolkien noosphere but plan for:
 * calvery - intended for visiting experts;
 * Dunefolk + dwarves - Baahubali style epics
 
+# ToDo
+
+Obviously table needs to be populated by MetaGamers but bounties for:
+1. Not all graphics fully extended for both genders (fisherman, warrior, rogue, archer);
+1. Monk is 10% too small (from apprentice), sash to be crimson, and needs staff added to all animations;
+1. Warrior is just shorted spearhead of spearman & removal of shaft;
+1. Test out animations for attack/parry/cast|shoot (SVG sprites);
+1. Link to specific tutorials or code reviews of existing tools/API/webhooks to learn whilst doing.
