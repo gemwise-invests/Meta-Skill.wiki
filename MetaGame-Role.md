@@ -1,0 +1,76 @@
+# Roles
+
+## Level 0 (guest + onboarding)
+
+<table>
+<tr><th>Appearance</td><th>Role</td><th>Base</td><th>Core</td><th>Peer Assess</td></tr>
+<tr><td>
+<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/child.png"></img>
+<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/child+female.png"></img>
+<td>Drop-in guest</td><td>Huh? What' this?</td><td>Sheeple</td><td>Newbie</td><td>Prosumer</td></tr>
+<tr><td>
+<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/mage.png"></img>
+<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/mage+female.png"></img>
+<td>Developer (any)</td><td>Can code, I'm sold</td><td></td><td></td><td></td></tr>
+<tr><td>
+<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/hunter.png"></img>
+<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/hunter+female.png"></img>
+<td>Designer (any)</td><td>I hustle, I bustle</td><td></td><td></td><td></td></tr>
+<tr><td>
+<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/thief.png"></img>
+<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/thief+female.png"></img>
+<td>Delivery (system)</td><td>Have laptop, will travel</td><td></td><td></td><td></td></tr>
+</table>
+
+## Level 1 Know-HOW Competency
+
+The following corresponds roughly with Pet3r's MetaGame entry classes ... I assume that between Level 0 and 1 there will be various quests (debug, new UI, some cryptoAPI integration) that gets rewarded with SEEDS and progressively rank up. I suggest 1/3rd learning, 1/3 quests, and 1/3 peer assessment (pledge your seeds for others to assess skills against themselves). The latter I'm still contemplating how ... 
+
+<table>
+<tr><th>Appearance</td><th>Role</td><th></td><th></td><th></td></tr>
+<tr><td>
+<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/white-mage.png"></img>
+<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/white-mage+female.png"></img>
+<td>(blockchain) Wizard</td><td>CryptoCrafter</td><td>DLT</td><td>Token/Solidarity</td><td>CryptoEconomics</td></tr>
+<tr><td>
+<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/illusionist.png"></img>
+<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/illusionist+female.png"></img>
+<td>(interspace) Illusionist</td><td>UX mashup</td><td>API</td><td>2D/3D</td><td>Interspace</td></tr>
+<tr><td>
+<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/red-mage.png"></img>
+<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/red-mage+female.png"></img>
+<td>(fullstack) Mage</td><td>Front/Backend</td><td>IDE</td><td>Software Engineering</td><td></td></tr>
+<tr><td>
+<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/bowman.png"></img>
+<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/bowman+female.png"></img>
+<td>(designer) Archer</td><td>Ethography</td><td>XML/CSS/Javascript</td><td>Frameworks</td><td>Customer Journey</td></tr>
+<tr><td>
+<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/druid.png"></img>
+<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/druid+female.png"></img>
+<td>(community) Druid</td><td>Communications</td><td>Promotion/Events</td><td>Copywriting Complexity reduction</td><td>Brand Ambassador</td></tr>
+<tr><td>
+<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/fisher.png"></img>
+<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/fisher+female.png"></img>
+<td>(custAcq) Fisher(wo)man</td><td>BusDev</td><td>Onboarding</td><td>Pre-sales</td><td>BotCrafter</td></tr>
+<tr><td>
+<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/warrior.png"></img>
+<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/warrior+female.png"></img>
+<td>(devOps) Warrior</td><td>Sysadmin</td><td>LAMP+network</td><td>Database</td><td>Performance Tuning</td></tr>
+<tr><td>
+<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/monk.png"></img>
+<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/monk+female.png"></img>
+<td>(product) Monk</td><td>QA</td><td>Project Management</td><td>Release</td><td>Compliance</td></tr>
+<tr><td>
+<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/rogue.png"></img>
+<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/rogue+female.png"></img>
+<td>(scout) Rogue</td><td>CyberSecurity</td><td>PenTesting</td><td>Security Analyst</td><td>HoneyNet</td></tr>
+<tr><td>
+<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/peasant.png"></img>
+<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/peasant+female.png"></img>
+<td>(punishment) Outcast</td><td>Social shaming</td><td>Phishing</td><td>Obnoxious conduct</td><td>Breach netiquette</td></tr>
+</table>
+
+## Level 2+ Know-WHAT mastery
+
+Diversification of roles per specific skill tree ... level 3 is personal icon, allowing scope for visiting experts.
+
