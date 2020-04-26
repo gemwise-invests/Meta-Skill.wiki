@@ -3,8 +3,8 @@
 1. [Scenario](/gemwise-invests/Meta-Skill/wiki/Proof-of-Concept#scenario)
 1. [Scene](/gemwise-invests/Meta-Skill/wiki/Proof-of-Concept#scene)
 1. [Smart Contract](/gemwise-invests/Meta-Skill/wiki/Proof-of-Concept#smart-contract)
-1. [Situation Normal](/gemwise-invests/Meta-Skill/wiki/Proof-of-Concept#situation-normal-(all-forked-up))
-1. [Shards, Signalling & Swarms](/gemwise-invests/Meta-Skill/wiki/Proof-of-Concept#shards,-signalling-and-Swarms)
+1. [Situation Normal](/gemwise-invests/Meta-Skill/wiki/Proof-of-Concept#situation-normal-all-forked-up)
+1. [Shards, Signalling & Swarms](/gemwise-invests/Meta-Skill/wiki/Proof-of-Concept#shards-signalling-and-Swarms) TBD
 
 ## Scenario 
 
