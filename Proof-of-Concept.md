@@ -45,7 +45,19 @@ The original [specs](https://docs.google.com/document/d/19DIMfSzj14FLj_9zEWpTfDF
 1. ![ZombieBird](https://raw.githubusercontent.com/wesnoth/wesnoth/master/data/core/images/units/undead/zombie-bat-die-1.png) ![ZombieDog](https://raw.githubusercontent.com/wesnoth/wesnoth/master/data/core/images/units/undead/zombie-wolf.png) ![ZombieMobile](https://raw.githubusercontent.com/wesnoth/wesnoth/master/data/core/images/units/undead/zombie-mounted.png) You will never think of Rover in the same light again
 
 ### Mutiny
+
 The ex-govt is here to "help" ... mostly themselves
 1. ![Infantry](https://github.com/imkharn/Battleground_Europe/blob/master/images/Infantry/infantry.png) ![Marine](https://raw.githubusercontent.com/imkharn/Battleground_Europe/master/images/Infantry/marine.png) ![Sniper](https://github.com/imkharn/Battleground_Europe/blob/master/images/Infantry/sniper.png) ![Grenadier](https://raw.githubusercontent.com/imkharn/Battleground_Europe/master/images/Infantry/grenadier.png) Light infantry
-1. ![RPG](https://raw.githubusercontent.com/imkharn/Battleground_Europe/master/images/Infantry/manpads.png) ![Flamer](https://raw.githubusercontent.com/imkharn/Battleground_Europe/master/images/Infantry/flamethrower.png) ![Anti-Armor](https://raw.githubusercontent.com/imkharn/Battleground_Europe/master/images/Infantry/antiarmor.png) Heavy Infantry
+1. ![RPG](https://raw.githubusercontent.com/imkharn/Battleground_Europe/master/images/Infantry/manpads.png) ![Flamer](https://raw.githubusercontent.com/imkharn/Battleground_Europe/master/images/Infantry/flamethrower.png) ![Anti-Armor](https://raw.githubusercontent.com/imkharn/Battleground_Europe/master/images/Infantry/antiarmor.png) ![Terrorist](https://raw.githubusercontent.com/imkharn/Battleground_Europe/master/images/Infantry/suicidebomber.png) Heavy Infantry
 1. ![Officer](https://raw.githubusercontent.com/imkharn/Battleground_Europe/master/images/Infantry/officer.png) ![Medic](https://raw.githubusercontent.com/imkharn/Battleground_Europe/master/images/Infantry/medic.png) Officer, medic
+
+## Shards, Signalling and Swarms
+
+The [basic concept](https://en.wikipedia.org/wiki/The_Wisdom_of_Crowds) is that a group can make collective decisions better than an individual expert when:
+* independent individuals 
+* diversity of opinions (even if eccentric)
+* draw upon decentralised local knowledge 
+* mechanism to aggregate into collective action
+* trust that the outcome will be fair.
+
+Now lets consider how a swarm of insects would attack the intrepid group above. (TBC)
