@@ -1,6 +1,6 @@
-# Proof of concept DAO Nomic
+# Proof of concept DAO Nomic 
 
-## Scenario
+## Scenario 
 
 ![campaign_image](https://user-images.githubusercontent.com/14944510/80296171-43826d80-87ab-11ea-9621-5afeaed4f5c8.png)
 
@@ -24,7 +24,7 @@ The constraints/boundaries of this instance are:
 
 Because this is a learn-by-doing exercise, we have to challenge the players to program the rope correctly to share and allow no more than two people to stand on ice, with all characters to be contiguous. We can increase difficulty for the players by (of course) inviting a few guests to join the campfire tea party and if they are "cheating" by communicating with voice, add a few random lurches due to ice cracking underfoot. So you can see in the above scene, players should "see" the TentacLAWS" but not the shipwreck further away. ie outside game foresight (aka cheating) should not affect game dynamics if at all possible. Here the smart contract is like enforcing the rules of chess ... I leave implementation as exercise for the reader.
 
-## Situation Normal (All Forked Up)
+## Situation Normal (All Forked Up) 
 
 ![TentacLAW](https://github.com/wesnoth/wesnoth/blob/master/data/core/images/portraits/monsters/deep-tentacle.png)
 
@@ -44,3 +44,8 @@ The original [specs](https://docs.google.com/document/d/19DIMfSzj14FLj_9zEWpTfDF
 1. ![ZombieKid](https://raw.githubusercontent.com/wesnoth/wesnoth/master/data/core/images/units/undead/zombie-dwarf.png) ![Zombie](https://github.com/wesnoth/wesnoth/blob/master/data/core/images/units/undead/zombie.png) ![ZombieBig](https://raw.githubusercontent.com/wesnoth/wesnoth/master/data/core/images/units/undead/soulless.png) Fortunately short on brains themselves, they are too slow to move in the cold
 1. ![ZombieBird](https://raw.githubusercontent.com/wesnoth/wesnoth/master/data/core/images/units/undead/zombie-bat-die-1.png) ![ZombieDog](https://raw.githubusercontent.com/wesnoth/wesnoth/master/data/core/images/units/undead/zombie-wolf.png) ![ZombieMobile](https://raw.githubusercontent.com/wesnoth/wesnoth/master/data/core/images/units/undead/zombie-mounted.png) You will never think of Rover in the same light again
 
+### Mutiny
+The ex-govt is here to "help" ... mostly themselves
+1. ![Infantry](https://github.com/imkharn/Battleground_Europe/blob/master/images/Infantry/infantry.png) ![Marine](https://raw.githubusercontent.com/imkharn/Battleground_Europe/master/images/Infantry/marine.png) ![Sniper](https://github.com/imkharn/Battleground_Europe/blob/master/images/Infantry/sniper.png) ![Grenadier](https://raw.githubusercontent.com/imkharn/Battleground_Europe/master/images/Infantry/grenadier.png) Light infantry
+1. ![RPG](https://raw.githubusercontent.com/imkharn/Battleground_Europe/master/images/Infantry/manpads.png) ![Flamer](https://raw.githubusercontent.com/imkharn/Battleground_Europe/master/images/Infantry/flamethrower.png) ![Anti-Armor](https://raw.githubusercontent.com/imkharn/Battleground_Europe/master/images/Infantry/antiarmor.png) Heavy Infantry
+1. ![Officer](https://raw.githubusercontent.com/imkharn/Battleground_Europe/master/images/Infantry/officer.png) ![Medic](https://raw.githubusercontent.com/imkharn/Battleground_Europe/master/images/Infantry/medic.png) Officer, medic
