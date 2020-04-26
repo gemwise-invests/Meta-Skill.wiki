@@ -1,5 +1,11 @@
 # Proof of concept DAO Nomic 
 
+1. [Scenario](/gemwise-invests/Meta-Skill/wiki/Proof-of-Concept#scenario)
+1. [Scene](/gemwise-invests/Meta-Skill/wiki/Proof-of-Concept#scene)
+1. [Smart Contract](/gemwise-invests/Meta-Skill/wiki/Proof-of-Concept#smart-contract)
+1. [Situation Normal](/gemwise-invests/Meta-Skill/wiki/Proof-of-Concept#situation-normal-(all-forked-up))
+1. [Shards, Signalling & Swarms](/gemwise-invests/Meta-Skill/wiki/Proof-of-Concept#shards,-signalling-and-Swarms)
+
 ## Scenario 
 
 ![campaign_image](https://user-images.githubusercontent.com/14944510/80296171-43826d80-87ab-11ea-9621-5afeaed4f5c8.png)
