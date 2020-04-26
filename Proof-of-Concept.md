@@ -4,7 +4,7 @@
 
 ![campaign_image](https://user-images.githubusercontent.com/14944510/80296171-43826d80-87ab-11ea-9621-5afeaed4f5c8.png)
 
-Settling back into his creaky chair, the MetaMagician (@jadbox) gazed at your party with a puzzled look. "You guys are a bit ... young to be trekking across the Glacier. Are you really that keen on seeking the Nomic DAO? Yes, I know of its power, the ability to scale to thousands which would supercede any existing guide but it's not for the faint of heart. You really have to go back and find the original DAO and tell me why you think you can do better. Anyway, I have a bit of a soft touch for those who dare to win. Talk with the monk camping out on the ice floes but beware, it can't hold more than two people". With that he hands you a rather tacky old rope which, if you close your eyes and pray, could serve as a swing bridge.
+> Settling back into his creaky chair, the MetaMagician (@jadbox) gazed at your party with a puzzled look. "You guys are a bit ... young to be trekking across the Glacier. Are you really that keen on seeking the Nomic DAO? Yes, I know of its power, the ability to scale to thousands which would supercede any existing guide but it's not for the faint of heart. You really have to go back and find the original DAO and tell me why you think you can do better. Anyway, I have a bit of a soft touch for those who dare to win. Talk with the monk camping out on the ice floes but beware, it can't hold more than two people". With that he hands you a rather tacky old rope which, if you close your eyes and pray, could serve as a swing bridge.
 
 ## Scene
 
@@ -25,3 +25,22 @@ The constraints/boundaries of this instance are:
 Because this is a learn-by-doing exercise, we have to challenge the players to program the rope correctly to share and allow no more than two people to stand on ice, with all characters to be contiguous. We can increase difficulty for the players by (of course) inviting a few guests to join the campfire tea party and if they are "cheating" by communicating with voice, add a few random lurches due to ice cracking underfoot. So you can see in the above scene, players should "see" the TentacLAWS" but not the shipwreck further away. ie outside game foresight (aka cheating) should not affect game dynamics if at all possible. Here the smart contract is like enforcing the rules of chess ... I leave implementation as exercise for the reader.
 
 ## Situation Normal (All Forked Up)
+
+![TentacLAW](https://github.com/wesnoth/wesnoth/blob/master/data/core/images/portraits/monsters/deep-tentacle.png)
+
+The original [specs](https://docs.google.com/document/d/19DIMfSzj14FLj_9zEWpTfDFL2Qi-oMRFC--HqG-5vp4/edit#) postulated a zombie apocalyse scenario. Apart from the physics of frozen corpsicles, we can add a few uninvited guests to the party
+
+### Master
+1. ![TentacLAW](https://raw.githubusercontent.com/wesnoth/wesnoth/master/data/core/images/units/monsters/deep-tentacle.png) The only sure thing in life is death and taxes, this boss combines both (eats your wallet to regenerate)
+1. ![Goverment PoliSea](https://raw.githubusercontent.com/wesnoth/wesnoth/master/data/core/images/units/monsters/seaserpent.png) Fortunately too large to get close to shore but suspected of disabling the first DAO
+1. ![Snake](https://raw.githubusercontent.com/wesnoth/wesnoth/master/data/core/images/units/monsters/water-serpent-n.png) you are more likely to see the local descendant but doesn't like exerting itself in the cold
+1. ![Fweep](https://github.com/wesnoth/wesnoth/blob/master/data/core/images/units/monsters/yeti.png) Nicknamed feature bloat, this fweepng creaturism easily disguises itself, appearing innocuous to eyes of non-experts
+
+### Mini-Boss
+1. 
+
+### Minions
+1. ![Ghoul](https://raw.githubusercontent.com/wesnoth/wesnoth/master/data/core/images/units/undead/ghoul.png) ![Necrophage](https://raw.githubusercontent.com/wesnoth/wesnoth/master/data/core/images/units/undead/necrophage.png) ![Ghast](https://raw.githubusercontent.com/wesnoth/wesnoth/master/data/core/images/units/undead/ghast.png) Whilst not your common brain-sucking undead, the poison is a definite party unfriend
+1. ![ZombieKid](https://raw.githubusercontent.com/wesnoth/wesnoth/master/data/core/images/units/undead/zombie-dwarf.png) ![Zombie](https://github.com/wesnoth/wesnoth/blob/master/data/core/images/units/undead/zombie.png) ![ZombieBig](https://raw.githubusercontent.com/wesnoth/wesnoth/master/data/core/images/units/undead/soulless.png) Fortunately short on brains themselves, they are too slow to move in the cold
+1. ![ZombieBird](https://raw.githubusercontent.com/wesnoth/wesnoth/master/data/core/images/units/undead/zombie-bat-die-1.png) ![ZombieDog](https://raw.githubusercontent.com/wesnoth/wesnoth/master/data/core/images/units/undead/zombie-wolf.png) ![ZombieMobile](https://raw.githubusercontent.com/wesnoth/wesnoth/master/data/core/images/units/undead/zombie-mounted.png) You will never think of Rover in the same light again
+
