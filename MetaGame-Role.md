@@ -72,6 +72,8 @@ The following corresponds roughly with Pet3r's MetaGame entry classes ... I assu
 <td>(punishment) Outcast</td><td>Social shaming</td><td>Phishing</td><td>Obnoxious conduct</td><td>Breach netiquette</td></tr>
 </table>
 
+The last is used as social signal of (temporary) leper status. Rules on how long and for what sin needs to be thrashed out by the MetaGaming community.
+
 ## Level 2+ Know-WHAT mastery
 
 Diversification of roles per specific skill tree ... level 3 is mastery icon,
