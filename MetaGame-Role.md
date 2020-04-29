@@ -76,7 +76,10 @@ The last is used as social signal of (temporary) leper status. Rules on how long
 
 ## Level 2+ Know-WHAT mastery
 
-Diversification of roles per specific skill tree ... level 3 is mastery icon,
+Diversification of roles per specific skill tree ... level 3 is mastery icon. Everything up to here is pretty much getting to 1st base. This is the point where [SEEDs](https://forum.metagame.wtf/t/the-metagame-seed-market/32/54) play a useful role. Another decision point is whether to allow multiple roles/chaacter cards. My initial thought is nope as should correspond to reality but on reflection, sometimes we want to switch careers so 
+1. 1st time is free card (equiv to 1 SEED from invite)
+1. can purchase additional cards at $10 x 2^total possessed cards - unique identity but different hats
+1. if cards sold? Reset to previous level but allow people to retract all the history to rebuild.
 
 # Reserved for Future Expansion
 
