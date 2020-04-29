@@ -51,6 +51,8 @@ The original [specs](https://docs.google.com/document/d/19DIMfSzj14FLj_9zEWpTfDF
 ### Monsters
 1. Real-time Attacks = Poor exception handling, deadlock, race conditions
 1. Spider = privacy breaches
+1. Locust
+1. Ant
 1. Snake = token design, miscalibration, behavioural economics, emergent properties
 
 ### Minions
