@@ -43,7 +43,15 @@ The original [specs](https://docs.google.com/document/d/19DIMfSzj14FLj_9zEWpTfDF
 1. ![Fweep](https://github.com/wesnoth/wesnoth/blob/master/data/core/images/units/monsters/yeti.png) Nicknamed feature bloat, this fweepng creaturism easily disguises itself, appearing innocuous to eyes of non-experts
 
 ### Mini-Boss
-1. 
+1. PapaBear, MommaBear, BearCub
+1. Aligator - legal attack
+1. Giant Rat - anything to do with concurrency
+1. Ouroboros offspring - token engineering falures
+
+### Monsters
+1. Real-time Attacks = Poor exception handling, deadlock, race conditions
+1. Spider = privacy breaches
+1. Snake = token design, miscalibration, behavioural economics, emergent properties
 
 ### Minions
 1. ![Ghoul](https://raw.githubusercontent.com/wesnoth/wesnoth/master/data/core/images/units/undead/ghoul.png) ![Necrophage](https://raw.githubusercontent.com/wesnoth/wesnoth/master/data/core/images/units/undead/necrophage.png) ![Ghast](https://raw.githubusercontent.com/wesnoth/wesnoth/master/data/core/images/units/undead/ghast.png) Whilst not your common brain-sucking undead, the poison is a definite party unfriend
