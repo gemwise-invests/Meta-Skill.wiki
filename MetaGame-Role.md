@@ -41,15 +41,21 @@ The following corresponds roughly with Pet3r's MetaGame entry classes ... I assu
 <tr><td>
 <img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/red-mage.png"></img>
 <img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/red-mage+female.png"></img>
-<td>(fullstack) Mage</td><td>Front/Backend</td><td>IDE</td><td>Software Engineering</td><td>Agile Sprints</td></tr>
+<td>(fullstack) Fire Mage</td><td>Front/Backend</td><td>IDE</td><td>Software Engineering</td><td>Agile Sprints</td></tr>
+<tr><td>from RaidGuild</td>
+<td>(data) Water Mage</td><td>Data munging</td><td>Python/Stats</td><td>ML/AI</td><td>Data Scientist</td></tr>
 <tr><td>
 <img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/bowman.png"></img>
-<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/bowman+female.png"></img>
+<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/bowman+female.png"></img></td>
 <td>(designer) Archer</td><td>Ethography</td><td>XML/CSS/Javascript</td><td>Frameworks</td><td>Customer Journey</td></tr>
 <tr><td>
 <img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/druid.png"></img>
-<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/druid+female.png"></img>
+<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/druid+female.png"></img></td>
 <td>(community) Druid</td><td>Communications</td><td>Promotion/Events</td><td>Copywriting Complexity reduction</td><td>Brand Ambassador</td></tr>
+<tr><td>From RaidGuild</td><td>
+InnKeeper
+Cleric (accounts)</td><td>Support<td></td><td></td><td>
+</td></tr>
 <tr><td>
 <img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/fisher.png"></img>
 <img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/fisher+female.png"></img>
@@ -76,7 +82,12 @@ The last is used as social signal of (temporary) leper status. Rules on how long
 
 ## Level 2+ Know-WHAT mastery
 
-Diversification of roles per specific skill tree ... level 3 is mastery icon. Everything up to here is pretty much getting to 1st base. This is the point where [SEEDs](https://forum.metagame.wtf/t/the-metagame-seed-market/32/54) play a useful role. Another decision point is whether to allow multiple roles/chaacter cards. My initial thought is nope as should correspond to reality but on reflection, sometimes we want to switch careers so 
+The general principles for choosing a particular imagery within the shared consensual metaverse is aimed to reduce cognitive friction when meeting new people for the first time. As such, the starting principles are
+1. rule of **implement** = time horizon. Sharp cutting combat roles for front-line firefighting (vs gremlins, bugs etc) are day-day vs more relaxed backline mage support
+1. guidance on **visibility** = dark (internal/invisible) vs light (customer facing operations) = avoid ego-tripping by allowing a spectrum but keeping the non-public roles for internal usage so long as consistent with implementation rule
+1. suggestion on **utility** = tech vs tact - there are specific skills in dealing with people (unlike bots) which deserves acknowledge tree branching of their own, hence most service/support roles basically carry less nasty cutlery (but can whip up a mean area spell like clerics).
+
+Diversification of roles per specific [skill tree](https://forum.metagame.wtf/t/complete-the-character-art/221/21?u=drllau) ... level 3 is mastery icon. Everything up to here is pretty much getting to 1st base. This is the point where [SEEDs](https://forum.metagame.wtf/t/the-metagame-seed-market/32/54) play a useful role. Another decision point is whether to allow multiple roles/character cards. My initial thought is nope as should correspond to reality but on reflection, sometimes we want to switch careers so:
 1. 1st time is free card (equiv to 1 SEED from invite)
 1. can purchase additional cards at $10 x 2^total possessed cards - unique identity but different hats
 1. if cards sold? Reset to previous level but allow people to retract all the history to rebuild.
