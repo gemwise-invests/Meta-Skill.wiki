@@ -21,8 +21,9 @@ There needs to be a question on gender (male/female/random) to enable the right 
 <tr><td>
 <img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/thief.png"></img>
 <img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/thief+female.png"></img>
-<td>Delivery (system)</td><td>Have laptop, will travel</td><td>Early adopter</td><td>Contributor</td><td>DAOops (DA oops!?)</td></tr>
+<td>Digger (system)</td><td>Have laptop, will travel</td><td>Early adopter</td><td>Contributor</td><td>DAOops (DA oops!?)</td></tr>
 </table>
+Digger is Aussie slang for foot-soldier ... can be interpreted as civilian infrastructure builder.
 
 ## Level 1 Know-HOW Competency
 
