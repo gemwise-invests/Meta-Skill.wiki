@@ -19,8 +19,8 @@ There needs to be a question on gender (male/female/random) to enable the right 
 <img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/hunter+female.png"></img>
 <td>Designer (any)</td><td>I hustle, I bustle</td><td>Advocate</td><td>Promotor</td><td>Maven</td></tr>
 <tr><td>
-<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/thief.png"></img>
-<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/thief+female.png"></img>
+<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/rogue.png"></img>
+<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/rogue+female.png"></img>
 <td>Digger (system)</td><td>Have laptop, will travel</td><td>Early adopter</td><td>Contributor</td><td>DAOops (DA oops!?)</td></tr>
 </table>
 Digger is Aussie slang for foot-soldier ... can be interpreted as civilian infrastructure builder.
@@ -41,9 +41,11 @@ The following corresponds roughly with Pet3r's MetaGame entry classes ... I assu
 <td>(interspace) Illusionist</td><td>UX mashup</td><td>API</td><td>2D/3D</td><td>Interspace</td></tr>
 <tr><td>
 <img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/red-mage.png"></img>
-<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/red-mage+female.png"></img>
+<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/red-mage+female.png"></img></td>
 <td>(fullstack) Fire Mage</td><td>Front/Backend</td><td>IDE</td><td>Software Engineering</td><td>Agile Sprints</td></tr>
-<tr><td>from RaidGuild</td>
+<tr><td><img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/mageWater.png"></img>
+<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/mageWater+female.png"></img>
+</td>
 <td>(data) Water Mage</td><td>Data munging</td><td>Python/Stats</td><td>ML/AI</td><td>Data Scientist</td></tr>
 <tr><td>
 <img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/bowman.png"></img>
@@ -70,8 +72,8 @@ Cleric (accounts)</td><td>Support<td></td><td></td><td>
 <img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/monk+female.png"></img>
 <td>(product) Monk</td><td>QA</td><td>Project Management</td><td>Release</td><td>Compliance</td></tr>
 <tr><td>
-<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/rogue.png"></img>
-<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/rogue+female.png"></img>
+<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/thief.png"></img>
+<img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/thief+female.png"></img>
 <td>(scout) Rogue</td><td>CyberSecurity</td><td>PenTesting</td><td>Security Analyst</td><td>HoneyNet</td></tr>
 <tr><td>
 <img src="https://github.com/gemwise-invests/Meta-Skill/blob/master/asset/img/peasant.png"></img>
@@ -105,7 +107,7 @@ The character graphics mainly draw from European Tolkien noosphere but plan for:
 # ToDo
 
 Obviously table needs to be populated by MetaGamers but bounties for:
-1. Not all graphics fully extended for both genders (fisherman, warrior, rogue, archer);
+1. Not all graphics fully extended for both genders (fisherman, warrior, thief, archer, dark mage);
 1. Monk is 10% too small (from apprentice), sash to be crimson, and needs staff added to all animations;
 1. Warrior is just shorted spearhead of spearman & removal of shaft;
 1. Test out animations for attack/parry/cast|shoot (SVG sprites);
